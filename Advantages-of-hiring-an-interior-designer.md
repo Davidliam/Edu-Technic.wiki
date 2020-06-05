@@ -8,7 +8,7 @@ And if there are things that are universally beautiful, by simple logic, there a
 
 2-Today's world is too complex. When you want to buy something and start looking, it is very likely that you will go crazy looking at the thousands of products that the market offers you, each with subtle differences and all selling as the best. It is impossible to know if you have made the best decision when you buy a car, a washing machine or a simple television. Fortunately, we can go to people who advise us on each subject, experts in a very specific field and who know details that we could not even see.
 
-Well, if you ask the washing machine vendor which one is the best one or if they explain why you have to buy one in particular and not the one next door, why don't you do the same when you are going to reform your house? Do you let an expert advise you which material or furniture is better? And here [wikihero](https://www.wikihero.org/)we have our second advantage.
+Well, if you ask the washing machine vendor which one is the best one or if they explain why you have to buy one in particular and not the one next door, why don't you do the same when you are going to reform your house? Do you let an expert advise you which material or furniture is better? And here [wikihero](https://www.wikihero.org/) we have our second advantage.
 
 3-You are going to save a lot of money. I have left for last, which I consider being the best advantage when hiring an interior decorator. It is about reducing the final bill of your reform.
 

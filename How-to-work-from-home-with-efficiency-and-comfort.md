@@ -6,7 +6,7 @@ Working from home sounds like a dream to many, and it's one of the benefits many
 
 In this article, I want to give you many ideas to work from home: trades, or professions that can be done from your home or anywhere else. There are many more remote jobs than you can imagine. Social networks, the internet ... has facilitated this work. We have yet to see a much bigger change, where many more people will work from home (or from anywhere else).
 
-Working for you (as an [**testerheld**](https://testerheld.de/geld-verdienen/heimarbeit/)) and working from home is totally different. When you work for someone else you have to show results - or work certain hours - but when you work for you you are responsible for yourself and, of course, also for the results.
+Working for you (as an [**Testerheld**](https://testerheld.de/geld-verdienen/heimarbeit/)) and working from home is totally different. When you work for someone else you have to show results - or work certain hours - but when you work for you you are responsible for yourself and, of course, also for the results.
 
 What does that mean? Well, there is no one to answer to if you don't get out of bed until 10 am, or if you take a 2-hour lunch break to watch the latest episode of the fashion series. It can be very easy to discover that you lose motivation quickly, that starting your workday is much more difficult than you thought and, in general, you are much less productive.
 

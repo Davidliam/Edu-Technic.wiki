@@ -20,11 +20,11 @@ The most used browser to access its mysteries is Tor's Onion, a deep browser who
 
 But then what is Hidden Wiki?
 
-Hidden Wiki is one of the best quality and most up-to-date directories on the [Deepweb](https://thehiddenwiki.eu/). Users can contribute to the directory to keep it up-to-date, provide feedback on a specific link, and vote for the sites that appear in it.
+Hidden Wiki is one of the best quality and most up-to-date directories on the Deep web. Users can contribute to the directory to keep it up-to-date, provide feedback on a specific link, and vote for the sites that appear in it.
 
 As you can imagine, this interactivity makes it a constantly changing directory and allows first-time users to find out if the link they want to visit is a fraud or not, which is generally very difficult to know in this deep area of ​​the Internet, where rules are practically nil.
 
-You can find Hidden Wiki easily, but you will have to be browsing the Internet through Tor, as common search engines do not have access to the directory. Remember that this area is plagued with criminals, scammers, and fraudulent offers, so you must be very careful if you do not want your information to be cloned or stolen.
+You can find [The Hidden Wiki](https://thehiddenwiki.eu/) easily, but you will have to be browsing the Internet through Tor, as common search engines do not have access to the directory. Remember that this area is plagued with criminals, scammers, and fraudulent offers, so you must be very careful if you do not want your information to be cloned or stolen.
 
 What can you find on Onion Link?
 

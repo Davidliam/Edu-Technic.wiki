@@ -13,7 +13,7 @@ If you're interested in learning more, don’t forget to check [Azure - Online C
 
 - **Data Collection** - When someone walks into your company, they probably expect to see someone who knows a lot about their products and services. Unfortunately, not every person who walks through the door has the right training or skill set to do this job. Luckily, you can get a degree in data collection so you can become a valuable part-time employee in many companies. It's also a good idea to get an MBA so you can teach people how to improve their data collection skills.
 
-- **Marketing **- If you have a passion for Marketing, you are in high demand these days. As the job market becomes more competitive, you will likely be in a position to market companies on your own, either on a full time or part time basis.
+- **Marketing** - If you have a passion for Marketing, you are in high demand these days. As the job market becomes more competitive, you will likely be in a position to market companies on your own, either on a full time or part time basis.
 
 - **Web Content Creation** - The internet has opened up a whole new world of opportunities for web content creation, but unfortunately some people who have never worked in this area are still unaware of the vast amount of opportunities that are out there. However, if you know something about web content, then you can create many articles, blog posts, and even viral campaigns to help market your business. There are a lot of opportunities to make money with this skill.
 
@@ -21,6 +21,6 @@ If you're interested in learning more, don’t forget to check [Azure - Online C
 
 - **Medical Information Technology** - If you have ever worked with computer software, you know the basics of information technology - how to use computer programs, how to write computer code, how to edit text documents - and how to manipulate computer networks. This knowledge is a very useful skill if you are going into medical research. For example, if you need to run a clinical trial, you need to understand the entire process.
 
-- **Programming **- You may not think this is a skill that is highly in demand, but it actually is. There are a lot of companies that hire programmers to work on software programs that will help to make their websites and customer service systems better. They also need people to help maintain their website and make changes that will increase traffic.
+- **Programming** - You may not think this is a skill that is highly in demand, but it actually is. There are a lot of companies that hire programmers to work on software programs that will help to make their websites and customer service systems better. They also need people to help maintain their website and make changes that will increase traffic.
 
 These five things are just a few of the most in demand things that you can be good at and become successful at. If you have these skills and you want to succeed, then it's easy to see why many companies are hiring people who have these skills to get into their company. In fact, there are a lot of people who are looking for programmers these days because so many companies have lost their original talent due to the ever-changing job market.

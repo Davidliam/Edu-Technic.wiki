@@ -1,0 +1,13 @@
+The first thing to keep in mind when starting out in this game is choosing the right level. You do not want to start the house on the roof and sign up for the most difficult games, either in person or online. It is better to be the winner at a simple table than the loser at a difficult table. Also, remember that the most important thing is that you enjoy poker and have fun. The fun doesn't have to be at odds with making money.
+
+With this clear, you have to learn the importance of hands. It is not the same to be the last to play as to be the one to start the hand. Take advantage of when you are in the last positions of the game to observe your opponents and their way of playing and betting. Knowing the other players, their tics, nervous signals, or bluffs and trying to guess the cards they carry is one of the most important skills a poker player should have. Some tics that are usually repeated, we can even classify them. For example: when a player looks at his cards too much it usually means that he has a good hand; That one of our opponents has perfectly arranged chips is a sign that he is a conservative player, so he will not risk too much and will only make big bets when he has a clear victory;
+
+As important as observing your tablemates and their performances is observing the games together. Therefore, you must pay attention to the cards on the table. Thus, you will get information about the play and the possibilities of the other players. It will help you decide whether to follow a hand or not. And here, another tip. Do not follow a hand simply because you have already bet on it, if you clearly have no chance of winning, fold.
+
+We have all heard of the mathematics of [Poker Online](http://www.multaqa.org). An expression that at first can throwback or sound like complicated algorithms. Not much less. The question is much simpler. The more times you enter the pot with a better hand than the other players, the more times you will win.
+
+As we said at the beginning, our attitude is essential when it comes to becoming a great poker player. You must keep your mind clear and stay focused throughout the game. When you feel tired or your concentration is weak, take a breath. It is better to lose a hand and focus on the rest of the game than to lose the thread of the game and, with it, the entire tournament.
+
+You should not only control and limit the consumption of alcoholic beverages during your game. It is also important that you apply limits when playing. To avoid disappointment, it is best that you set a limit in relation to the amount of money you are going to bet on the game, tournament, or poker session.
+ 
+

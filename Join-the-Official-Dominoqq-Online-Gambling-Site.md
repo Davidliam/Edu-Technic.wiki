@@ -12,7 +12,7 @@ Play Anywhere Another advantage that you can get, of course, you can play anywhe
 
 Many Transactions When you join the Dominoqq online gambling site, of course, you will get the facilities to make transactions. The Dominoqq gambling site makes it easy for players to make deposits. Starting from supporting local Indonesian banks such as BCA, BNI, BRI, MANDIRI to receiving deposits via Telkomsel, Xl, Axis pulses and also E-wallets such as Ovo, Dana, Gopay, LinkAja! The players on the Dominoqq site will never have any trouble making transactions.
 
-Many other bonus advantages are also provided by online [ domino99]( https://sesese999.com/)sites, namely, you can get various bonuses. Bonuses that are given are not only for old players but for new players will also get bonuses. You can get various bonuses, namely a Turnover bonus of 0.5% every day and a referral bonus of 20% for life by inviting friends to join.
+Many other bonus advantages are also provided by online [ domino99]( https://sesese999.com/) sites, namely, you can get various bonuses. Bonuses that are given are not only for old players but for new players will also get bonuses. You can get various bonuses, namely a Turnover bonus of 0.5% every day and a referral bonus of 20% for life by inviting friends to join.
 
 You will not get the advantages and conveniences above on other online dominoqq gambling sites other than the Official and Trusted Dominoqq Gambling Site. Register for dominoqq on the Domino99 site!
  

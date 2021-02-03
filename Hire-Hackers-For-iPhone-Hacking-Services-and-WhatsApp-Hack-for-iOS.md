@@ -24,6 +24,7 @@ Now when know what a hired whatsapp hacker can do and the possible ways to hire 
 ● Some professional hackers might have a criminal background that you may not know about. They would hide this from you for money and would secretly access everything from you without letting you be suspicious of them. That would be more risky.
 
 **## Hire Hackers For Whatsapp Hacks App.**
+
 You must be very careful while renting Hackers for whatsapp hacks app, because these services have no accountability and cannot be trusted completely unless authorised. For your safety; 
 ● You should not reveal your complete identity to the hired hacker.
 ● Never do the payments with your credit card.

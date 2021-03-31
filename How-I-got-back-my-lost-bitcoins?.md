@@ -10,7 +10,7 @@ A private key is a 256-digit number that can also be represented as a 64-digit h
 
 How many of us know the private keys of our memory wallets? Some wallets don't even provide private keys, instead of giving opening phrases with which you can restore your wallet in case of unforeseen circumstances. As a general rule, opening sentences consist of 12-16 words that users are encouraged to write on a piece of paper and keep in a safe place. It is impossible to pick up the seed phrase consisting of 12-16 words at random.
 
-We all wrote the seeds on a piece of paper, put them in a safe or a bank cell, and sat satisfied, trusting in the safety of [https://brokercomplaintalert.com/online-trading-scams/](recover lost bitcoin). However, you should always remember that, on the other hand, you can break the wallet.
+We all wrote the seeds on a piece of paper, put them in a safe or a bank cell, and sat satisfied, trusting in the safety of **[recover lost bitcoin](https://brokercomplaintalert.com/online-trading-scams/)**. However, you should always remember that, on the other hand, you can break the wallet.
 
 Almost everyone has wallets installed on a computer or smartphone. You can open them with the simplest password and sometimes with a fingerprint. In turn, hardware cryptocurrency wallets in most cases are protected by a 4-digit PIN code. And how long does it take to steal your bitcoins?
 

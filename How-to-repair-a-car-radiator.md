@@ -8,7 +8,7 @@ A common fault that makes it necessary to repair the cooling radiator of the car
 
 Special attention must be paid when the warning light (or other indication in text format) on the instrument panel warns that the antifreeze level is not correct. In addition, it is essential to observe the remains of this liquid that the vehicle may leave on the ground since they can guide the approximate position of the leak. These evacuations should not be confused with the expulsion of condensed (colorless) water, coming from the air conditioning, or oil.
 
-# **Steps to repair a car radiator **
+**# Steps to repair a car radiator**
 
 **Here are the basic steps to repair a car radiator when there is a leak:**
 

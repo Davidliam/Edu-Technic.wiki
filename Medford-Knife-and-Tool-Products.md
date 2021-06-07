@@ -1,4 +1,6 @@
 Medford Knife and tool products are synonymous with cutting-edge tools that make a big difference in your quality of life. This is a brand that you can trust and depend on when it comes to survival. This is a name that you can trust and they have products for just about any need you may have. If you want to get the best value for your hard-earned dollar, then **[Medford knife and tool products](https://knifeandcarry.com/manufacturer/medford-knife-tool)** are one brand you should be checking out.
+
+![Medford knife and tool products](https://knifeandcarry.com/wp-content/uploads/2020/08/Grommets-Logo-Color.png)
  
 If you're looking for a way to save some money while buying high-quality products, then you should definitely take a look at Medford Knives and their line of products. Their website has all the information you need to know about all the products they carry, including pricing and which stores offer them the best deals. You can order online and get the product delivered directly to your home or office in just a few days. Some of their products include flash drives, knives, screwdrivers, wrenches, pliers, and more. Their basic yet professional set of tools is really popular with just about everyone who uses them.
 

@@ -1,6 +1,6 @@
 Dry transfer lettering is a method used to transfer lettering from a surface such as wood, acrylic, paper, or fabric to another surface, usually a cardboard or plastic sheet. When transferring lettering to a wooden surface, for instance, the lettering must first be covered with a protective coating such as varnish or an oil-based acrylic sealer. Then the lettering is transferred by using a tool such as a blowgun or by using a felt-tip pen that has been soaked in glue. This type of lettering can also be created with the use of a drywall knife and a piece of tape.
 
-![DTL](https://drytransferletters.com/)
+![ custom dry tranfer letters at DTL](https://drytransferletters.com/wp-content/uploads/2020/10/header-image-768x576.jpg)
  
 When using [custom dry tranfer letters at DTL](https://drytransferletters.com/), it is important to remember that there are different types of lettering that will work better with certain types of surfaces. A thick vinyl lettering will work best on a smooth, flat, and clear surface. The method should be avoided on a textured or peeling surface as the textured or peeling surface will most likely leave large, white bubbles in the transfer process which will not look good at all. For this reason, textured surfaces should be avoided when using this method to create lettering. This method will also work better if the textured surface is slightly raised and not flat as the textured surface may have more resistance to being flat than the smooth surface.
 

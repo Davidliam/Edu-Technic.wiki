@@ -4,11 +4,11 @@ There is an uptick in searches on Google for: how to spy on iPhone, how to track
 
 With the popularity of apps like Facebook, Instagram, Snapchat, and WhatsApp so readily available. It becomes less about keeping in touch with friends and relatives and becoming a dangerous space creating virtual places where bad things can happen. Children could become contacted by pedophiles, cyber bullies, or those that might just convince them to make ill-advised choices. To be honest, spying on an iPhone may not be a bad idea, it only depends on your motive/reason.
 
-H2: 3 Best Ways to Spy on an iPhone Remotely
+## 3 Best Ways to Spy on an iPhone Remotely
 
 It is not surprisingly that there are actually many ways people can spy on iPhones remotely these days. There are three ways in particular that are deemed to be among the easiest and user-friendly. If you use any of these to monitor target iPhones, you are guaranteed to get effective results.
 
-The three best ways include:
+### The three best ways include:
 
     Using CPSS (Cell Phone Spy Solution - cellphonespysolution@gmail.com)
     Use iPhone Spy App (Telenitrox)
@@ -16,9 +16,9 @@ The three best ways include:
 
 Let’s take a lot at the ways that each of these methods get used to monitor and spy on the target iPhone.
 
-H2: 1. Spy for iPhone Using CPSS:
+## 1. Spy for iPhone Using CPSS:
 
-What do you need?
+### What do you need?
 
     Request CPSS by sending an email to cellphonespysolution@gmail.com
     Target’s phone number or iCloud details
@@ -42,7 +42,7 @@ Once you take these steps, you can sign in and wait for the device to log into t
 
 Note: If you want to activate the iCloud backup on the iPhone yourself, go into settings, and manually turn on iCloud backup with these steps: Settings > iPhone Owner’s Name > iCloud > iCloud Backup. This automatically backs up Your iPhone every day when connected to power, locked, and on Wi-Fi.
 
-H2: What Can You Monitor with the CPSS Spyware?
+## What Can You Monitor with the CPSS Spyware?
 
     Manage Calls: With CPSS installed, you have the ability to view all the outgoing calls or incoming calls of the device being spied. Apart from that, the software highlights the duration of the calls and the time they were made. This same feature will allow you to block some phone calls from undesired or predefined numbers of the targeted device. This blocking is done from the control panel.
     Tracks All Text Messages: Any messages sent or received – even the deleted messages will be available to you – from the targeted device can be accessed and the contents read. The time and date of sending or receiving messages are displayed on the control panel, including who sent or who the message was sent to.
@@ -54,9 +54,9 @@ H2: What Can You Monitor with the CPSS Spyware?
     Remote Control: it is a tendency that smart phones are getting lost day in day out. With CPSS software, you are able to erase any useful information that may be risky if the device lands on the wrong hands.
     Unlimited Change of Devices: even if you have installed CPSS software on one device, you can only use it on one device at a particular time. However, you can also change to another device of target when need arises, without the task of again purchasing a brand new license.
 
-H2: 2. Telenitrox – One of The All-Time Top 3 Best Spy App for iPhone
+## 2. Telenitrox – One of The All-Time Top 3 Best Spy App for iPhone
 
-What do you need?
+### What do you need?
 
     Send an email to telenitrox@gmail.com to request Telenitrox cell phone monitoring service in order to install Telenitrox remotely
     Keep iPhone connected to internet for installation

@@ -4,13 +4,11 @@ Stress and anxiety are the two most common psychological conditions among the po
 
 The fast pace of life, the high level of work demands, concerns as well as multiple other factors, give shape to a complex symptomatic picture where the psychic and the physical are combined.
 
-Thus, according to data from the Spanish Society for the Study of Anxiety and Stress (SEAS), 9 out of 10 people claim to have felt anxiety throughout the year 2017.  It is a striking fact that should invite us to reflect.
-
 ## Can you reduce stress and anxiety without drugs?
 
 According to the report of the Spanish Agency for Medicines and Health Products (AEMPS), every year the consumption of sedatives and hypnotics increases. Psychotropic drugs are a common and almost daily resource to alleviate our worries, our emotional pain, and our anguish.
 
-Now, could we treat these psychological states without resorting to chemicals? It is clear that each case is unique, that it will always be the psychology and [health](https://www.topapotheke24.de/)professionals who will assess each situation, and that sometimes it is necessary to resort to pharmacological treatment.
+Now, could we treat these psychological states without resorting to chemicals? It is clear that each case is unique, that it will always be the psychology and [health](https://www.topapotheke24.de/) professionals who will assess each situation, and that sometimes it is necessary to resort to pharmacological treatment.
 
 However, studies like the one published by Harvard University show us that stress and anxiety can be reduced in a very concrete way: by learning to manage our emotions.
 
